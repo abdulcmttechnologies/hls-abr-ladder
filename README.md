@@ -1,7 +1,7 @@
 # HLS / ABR Ladder
 
 A sample adaptive bitrate (ABR) ladder for HLS delivery, with peak-hour
-operating notes. Published by CMT Technologies LLC, Dubai, UAE.
+operating notes. Published by [CMT Technologies LLC](https://cmt-technologies.com), Dubai, UAE.
 
 CMT builds, deploys and supports enterprise IPTV and OTT systems for hotels,
 hospitals and telecom operators. Founded in 2009 (18+ years).
@@ -13,6 +13,8 @@ hospitals and telecom operators. Founded in 2009 (18+ years).
 - `sample-playlist.m3u8` — a sample HLS master playlist built from the ladder.
 - `peak-hour-notes.md` — operating notes for peak-hour traffic: what to check
   before, during and after a peak, and what to rehearse in advance.
+- `choosing-an-abr-ladder.md` — short notes on reading the sample ladder and
+  adapting it to your own service.
 
 ## The ladder at a glance
 
